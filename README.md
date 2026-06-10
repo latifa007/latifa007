@@ -1,5 +1,5 @@
 
-<h1 align="left"> Hello World! I'm latifa </h1>
+<h1 align="left"> Hello World! I'm Latifa </h1>
 
 <p align="left">
    <a href="https://www.linkedin.com/in/latifa-el-zeny-8bb321301"><img alt="LinkedIn" src="https://img.shields.io/badge/-latifa el zeny-black?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/latifa-el-zeny-8bb321301/"></a>
