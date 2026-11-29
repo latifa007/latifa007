@@ -6,7 +6,7 @@
    <a href="mailto:latifaalzaini0n@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/-latifaalzaini0@gmail.com-black?style=flat-square&logo=Gmail&logoColor=white&link=mailto:latifaalzaini0@gmail.com"></a>
 </p>
 
-<h3 align="left">  Aspiring Bioinformatician, a | Artist at Heart | Lifelong Learner </h3>
+<h3 align="left">  Computer Science Student | Aspiring Bioinformatician </h3>
 
 ---
 
