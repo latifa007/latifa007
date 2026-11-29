@@ -6,16 +6,16 @@
    <a href="mailto:latifaalzaini0n@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/-latifaalzaini0@gmail.com-black?style=flat-square&logo=Gmail&logoColor=white&link=mailto:latifaalzaini0@gmail.com"></a>
 </p>
 
-<h3 align="left">  Aspiring AI & Machine Learning Engineer | Artist at Heart | Lifelong Learner </h3>
+<h3 align="left">  Aspiring Bioinformatician, a | Artist at Heart | Lifelong Learner </h3>
 
 ---
 
 <!-- credits for gif https://gph.is/g/ZWg5jr7 -->
 <img align="right" height="150" width="210" src="https://miro.medium.com/v2/resize:fit:640/format:webp/1*ii-gY4avnTCGLL5-BNcGhQ.gif">
 
-🎓 Computer Science student, future Master's in **Robotics -& AI?!!-**  
-🌱 Currently learning: **Python**, **C#**, **React**, **HTML/CSS**  
-🌍 Passionate about making AI **eco-friendly** and using it to improve industries  
+🎓 Computer Science student, future Master's in **Bioinformatics -& Robotics?!!-**  
+🌱 Can write in: **Java**, **JavaScript**,**C#** ,**HTML/CSS**, **Python**. Currently learning:**React**  
+🌍 Passionate about making tech **eco-friendly** and using it to improve industries  
 🎵 Avid reader, movie watcher & music lover (seriously, it’s a personality trait)
   
 ---
